@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-Tac-Toe · Gentle Edition</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-gradients"></div>
+    <main class="page">
+      <header class="hero">
+        <div class="badge">Calm Play</div>
+        <h1>Крестики-нолики для вдохновения</h1>
+        <p class="subtitle">
+          Расслабьтесь с быстрой партией против компьютера. Победа дарит
+          промокод, поражение — возможность сыграть ещё раз.
+        </p>
+      </header>
+
+      <section class="card">
+        <div class="panel">
+          <div class="label">Вы играете за</div>
+          <div class="player-tag">
+            <img src="assets/icons/cross.svg" alt="X" />
+            <span>Крестик</span>
+          </div>
+        </div>
+
+        <div class="board" id="board">
+          <button class="cell" data-index="0"></button>
+          <button class="cell" data-index="1"></button>
+          <button class="cell" data-index="2"></button>
+          <button class="cell" data-index="3"></button>
+          <button class="cell" data-index="4"></button>
+          <button class="cell" data-index="5"></button>
+          <button class="cell" data-index="6"></button>
+          <button class="cell" data-index="7"></button>
+          <button class="cell" data-index="8"></button>
+        </div>
+
+        <div class="status-row">
+          <div class="status-label" id="status">Ваш ход</div>
+          <button class="ghost" id="reset-btn">Новая партия</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-backdrop hidden" id="win-modal">
+      <div class="modal">
+        <div class="modal-label">Победа!</div>
+        <h2>Ваш промокод</h2>
+        <div class="promo-code" id="promo-code">— — — — —</div>
+        <p class="modal-note">Мы уже отправили код в Telegram.</p>
+        <div class="modal-actions">
+          <button class="primary" id="play-again-win">Сыграть ещё</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-backdrop hidden" id="result-modal">
+      <div class="modal">
+        <div class="modal-label muted">Игра окончена</div>
+        <h2 id="result-title">Попробуйте снова</h2>
+        <p id="result-message">Компьютер победил. Возьмите реванш!</p>
+        <div class="modal-actions">
+          <button class="primary" id="play-again">Играть снова</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
+
