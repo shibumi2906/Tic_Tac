@@ -46,3 +46,4 @@ flask run --host=0.0.0.0 --port=5000
 ## Дизайн
 
 Пастельные цвета (dusty rose, sage, beige), шрифты Playfair Display (заголовки) + Inter (текст), минимальный JS, SVG-иконки для фигур.
+
